@@ -624,11 +624,11 @@
 
     move v4, v7
 
-    invoke-static {v3}, Lcom/topstack/kilonotes/darkmode/DarkMode;->paperPaint(Landroid/graphics/Bitmap;)Landroid/graphics/Paint;
+    invoke-static {v3}, Lcom/topstack/kilonotes/darkmode/DarkMode;->paperBitmap(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
 
-    move-result-object v6
+    move-result-object v3
 
-    invoke-virtual {v0, v3, v4, v2, v6}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    invoke-virtual {v0, v3, v4, v2, v4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
     const/4 v8, 0x2
 

@@ -30,7 +30,7 @@
         }
     .end annotation
 
-    .line 195
+    .line 196
     iput-object p1, p0, Lcom/topstack/kilonotes/darkmode/DarkMode$2;->val$act:Landroid/app/Activity;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -43,7 +43,7 @@
 .method public onClick(Landroid/content/DialogInterface;I)V
     .registers 3
 
-    .line 198
+    .line 199
     :try_start_0
     invoke-interface {p1}, Landroid/content/DialogInterface;->dismiss()V
     :try_end_3
@@ -54,13 +54,13 @@
     :catchall_4
     move-exception p1
 
-    .line 199
+    .line 200
     :goto_5
     iget-object p1, p0, Lcom/topstack/kilonotes/darkmode/DarkMode$2;->val$act:Landroid/app/Activity;
 
     invoke-static {p1, p2}, Lcom/topstack/kilonotes/darkmode/DarkMode;->setMode(Landroid/content/Context;I)V
 
-    .line 200
+    .line 201
     :try_start_a
     iget-object p1, p0, Lcom/topstack/kilonotes/darkmode/DarkMode$2;->val$act:Landroid/app/Activity;
 
@@ -73,7 +73,7 @@
     :catchall_10
     move-exception p1
 
-    .line 201
+    .line 202
     :goto_11
     return-void
 .end method

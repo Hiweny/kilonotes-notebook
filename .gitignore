@@ -1,5 +1,5 @@
 *.apk
-base/
-src/
-dist/
+/base/
+/src/
+/dist/
 apktool.jar

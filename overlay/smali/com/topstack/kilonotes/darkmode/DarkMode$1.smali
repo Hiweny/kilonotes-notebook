@@ -21,7 +21,7 @@
 .method constructor <init>()V
     .registers 1
 
-    .line 99
+    .line 172
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -32,13 +32,13 @@
 .method public onClick(Landroid/view/View;)V
     .registers 2
 
-    .line 102
+    .line 175
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p1
 
     invoke-static {p1}, Lcom/topstack/kilonotes/darkmode/DarkMode;->showDialog(Landroid/content/Context;)V
 
-    .line 103
+    .line 176
     return-void
 .end method

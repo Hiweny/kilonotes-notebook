@@ -64,7 +64,7 @@
     <color name="decoupage_paper_selected_background">#ff2f7cee</color>
     <color name="decoupage_step_selected">#ffa48bff</color>
     <color name="decoupage_tool_background">#ff17181b</color>
-    <color name="default_shadowback_color">#fff0f0f3</color>
+    <color name="default_shadowback_color">#ff1b1c20</color>
     <color name="default_textColor">#ffededf0</color>
     <color name="dialog_check_in_guide_title_color">#ffb09fda</color>
     <color name="dim_foreground_material_dark">#ffc8c8ce</color>
@@ -272,11 +272,11 @@
     <color name="vip_shop_vip_benefits_text">#ffc8c8ce</color>
     <color name="vip_store_abroad_policy_color">#ff9b9ba1</color>
     <color name="vip_store_background_color">#ff151619</color>
-    <color name="vip_store_handbook_cover_title_text_color">#ff2a6690</color>
+    <color name="vip_store_handbook_cover_title_text_color">#ff7fb3e0</color>
     <color name="vip_store_membership_benefits">#ffe6e6ea</color>
     <color name="vip_store_more_and_pick_up_text_color">#ff8e8e95</color>
     <color name="vip_store_policy_and_agreement_color">#ffb49b8c</color>
-    <color name="vip_store_title_color">#fff0f0f3</color>
+    <color name="vip_store_title_color">#ff1b1c20</color>
     <color name="vip_store_vip_login_background">#ffc19a5c</color>
     <color name="vip_store_vip_login_stroke">#ffd8bea1</color>
     <color name="vip_store_vip_login_text">#ffcdb6a5</color>

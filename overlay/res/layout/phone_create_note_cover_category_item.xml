@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/sp_48" android:textStyle="bold" android:textColor="@color/text_primary" android:ellipsize="end" android:id="@id/cover_category_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="@dimen/dp_48" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.topstack.kilonotes.base.component.view.OverScrollCoordinatorRecyclerView android:id="@id/cover_list_recycle_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/cover_category_name" app:scrollOrientation="horizontal" />
+    <View android:id="@id/split_line" android:background="@drawable/pad_create_note_split_line" android:layout_width="fill_parent" android:layout_height="@dimen/dp_1" android:layout_marginStart="@dimen/dp_48" app:layout_constraintTop_toBottomOf="@id/cover_list_recycle_view" />
+</androidx.constraintlayout.widget.ConstraintLayout>

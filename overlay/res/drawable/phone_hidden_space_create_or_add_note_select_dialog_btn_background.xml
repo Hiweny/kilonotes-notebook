@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <gradient android:startColor="@color/dm_3b92ff" android:endColor="@color/dm_b24de3" android:angle="0.0" />
+        </shape>
+    </item>
+    <item android:left="@dimen/dp_6" android:top="@dimen/dp_6" android:right="@dimen/dp_6" android:bottom="@dimen/dp_6">
+        <shape android:shape="oval">
+            <solid android:color="@color/surface_bg" />
+        </shape>
+    </item>
+</layer-list>

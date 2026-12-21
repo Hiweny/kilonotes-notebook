@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/dp_49" />
+    <stroke android:width="@dimen/dp_4" android:color="@color/dm_8460ff" android:dashWidth="@dimen/dp_15" android:dashGap="@dimen/dp_4" />
+</shape>

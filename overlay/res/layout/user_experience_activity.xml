@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/common_round_corner_bg" android:padding="@dimen/dp_48" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/dp_48">
+        <ImageView android:id="@id/user_experience_back" android:layout_width="@dimen/dp_48" android:layout_height="@dimen/dp_48" android:src="@drawable/base_icon_back" android:scaleType="fitXY" />
+        <TextView android:textSize="@dimen/sp_32" android:textStyle="bold" android:textColor="@color/text_primary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="@dimen/dp_48" android:text="@string/about_user_experience" android:layout_marginStart="@dimen/dp_48" android:layout_toEndOf="@id/user_experience_back" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/dp_92">
+        <TextView android:textSize="@dimen/sp_28" android:textColor="@color/text_primary" android:gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/about_user_experience" />
+        <androidx.appcompat.widget.SwitchCompat android:theme="@style/Theme.Kilonotes.SwitchCompat" android:id="@id/user_experience_switch" android:layout_width="wrap_content" android:layout_height="@dimen/dp_40" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/sp_20" android:textColor="@color/dm_909090" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_8" android:text="@string/about_user_experience_spec" android:lineSpacingExtra="@dimen/dp_8" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/surface_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="fill_parent" android:layout_height="@dimen/dp_1" android:src="@drawable/phone_album_list_divider" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/photo_album_rev" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

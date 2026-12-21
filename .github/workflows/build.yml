@@ -18,10 +18,14 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - uses: android-actions/setup-android@v3
-
-      - name: Install build-tools
-        run: sdkmanager "build-tools;34.0.0" "platforms;android-34" > /dev/null
+      - name: Ensure Android build-tools
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          if [ -x "$SDKM" ]; then
+            yes | "$SDKM" --licenses >/dev/null 2>&1 || true
+            "$SDKM" "build-tools;34.0.0" "platforms;android-34" >/dev/null 2>&1 || true
+          fi
+          ls "$ANDROID_HOME/build-tools"
 
       - name: Download base APK
         env:
@@ -36,9 +40,22 @@ jobs:
       - name: Decode base APK
         run: java -jar apktool.jar d -f base/app.apk -o src
 
-      - name: Apply mod overlay
+      - name: Strip PlayMod files
         run: |
-          if [ -d overlay ]; then cp -r overlay/. src/; fi
+          python3 - <<'PY'
+          import os
+          for rel in open('overlay-delete.txt', encoding='utf-8').read().splitlines():
+              rel = rel.strip()
+              if not rel: continue
+              p = os.path.join('src', rel)
+              if os.path.isfile(p):
+                  os.remove(p)
+          print('deleted files applied')
+          PY
+          find src/smali* -type d -empty -delete 2>/dev/null || true
+
+      - name: Apply mod overlay
+        run: cp -r overlay/. src/
 
       - name: Build APK
         run: java -jar apktool.jar b src -o dist/unsigned.apk
@@ -46,6 +63,7 @@ jobs:
       - name: Align and sign
         run: |
           BT="$ANDROID_HOME/build-tools/34.0.0"
+          [ -x "$BT/zipalign" ] || BT=$(ls -d "$ANDROID_HOME"/build-tools/* | tail -1)
           "$BT/zipalign" -f -p 4 dist/unsigned.apk dist/aligned.apk
           "$BT/apksigner" sign --ks signing/notebook.jks --ks-pass pass:notebook123 --key-pass pass:notebook123 --ks-key-alias notebook \
             --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --out dist/notebook.apk dist/aligned.apk
@@ -58,5 +76,8 @@ jobs:
           tag_name: v3.3.1-dark.${{ github.run_number }}
           name: 笔记本 3.3.1 深色版 build ${{ github.run_number }}
           body: |
-            基于 千本笔记 3.3.1 改造：移除 PlayMod 开屏/浮标，新增深色模式（跟随系统/浅色/深色），应用名「笔记本」，线性图标。
+            基于 千本笔记 3.3.1 改造：
+            - 移除 PlayMod 启动链（开屏、更新/广告弹窗、悬浮小浮标、playmods 水印）
+            - 新增深色模式设置（跟随系统 / 浅色 / 深色），全应用资源级夜间适配
+            - 应用名改为「笔记本」，全新线性图标
           files: dist/notebook.apk

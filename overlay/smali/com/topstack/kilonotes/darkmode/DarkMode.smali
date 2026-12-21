@@ -33,59 +33,60 @@
 
     return-void
 
-    .line 135
+    .line 138
     :cond_3
     :try_start_3
     invoke-static {p1}, Lcom/topstack/kilonotes/darkmode/DarkMode;->isNight(Landroid/content/Context;)Z
 
     move-result p1
 
-    if-eqz p1, :cond_1e
+    if-nez p1, :cond_a
 
-    .line 136
+    return-void
+
+    .line 139
+    :cond_a
+    invoke-virtual {p0}, Landroid/graphics/Paint;->getColorFilter()Landroid/graphics/ColorFilter;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_11
+
+    return-void
+
+    .line 140
+    :cond_11
     new-instance p1, Landroid/graphics/ColorMatrix;
 
     const/16 v0, 0x14
 
     new-array v0, v0, [F
 
-    fill-array-data v0, :array_26
+    fill-array-data v0, :array_28
 
     invoke-direct {p1, v0}, Landroid/graphics/ColorMatrix;-><init>([F)V
 
-    .line 142
+    .line 146
     new-instance v0, Landroid/graphics/ColorMatrixColorFilter;
 
     invoke-direct {v0, p1}, Landroid/graphics/ColorMatrixColorFilter;-><init>(Landroid/graphics/ColorMatrix;)V
 
     invoke-virtual {p0, v0}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
-
-    .line 143
-    goto :goto_22
-
-    .line 144
-    :cond_1e
-    const/4 p1, 0x0
-
-    invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
-    :try_end_22
-    .catchall {:try_start_3 .. :try_end_22} :catchall_23
-
-    .line 147
-    :goto_22
-    goto :goto_24
-
-    .line 146
-    :catchall_23
-    move-exception p0
+    :try_end_25
+    .catchall {:try_start_3 .. :try_end_25} :catchall_26
 
     .line 148
-    :goto_24
+    goto :goto_27
+
+    .line 147
+    :catchall_26
+    move-exception p0
+
+    .line 149
+    :goto_27
     return-void
 
-    nop
-
-    :array_26
+    :array_28
     .array-data 4
         0x3ee978d5    # 0.456f
         -0x40774bc7    # -1.068f
@@ -379,7 +380,7 @@
     goto :goto_1f
 
     :cond_1e
-    move v2, v1
+    const/4 v2, 0x0
 
     :goto_1f
     return v2
@@ -451,16 +452,22 @@
     move-result v0
 
     .line 113
-    nop
+    const/4 v1, 0x3
+
+    new-array v1, v1, [Ljava/lang/String;
 
     .line 114
-    const-string v1, "dark_mode_follow_system"
+    const-string v2, "dark_mode_follow_system"
 
-    const-string v2, "\u8ddf\u968f\u7cfb\u7edf"
+    const-string v3, "\u8ddf\u968f\u7cfb\u7edf"
 
-    invoke-static {p0, v1, v2}, Lcom/topstack/kilonotes/darkmode/DarkMode;->str(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2, v3}, Lcom/topstack/kilonotes/darkmode/DarkMode;->str(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    aput-object v2, v1, v3
 
     .line 115
     const-string v2, "dark_mode_light"
@@ -471,18 +478,22 @@
 
     move-result-object v2
 
+    const/4 v3, 0x1
+
+    aput-object v2, v1, v3
+
     .line 116
-    const-string v3, "dark_mode_dark"
+    const-string v2, "dark_mode_dark"
 
-    const-string v4, "\u6df1\u8272"
+    const-string v3, "\u6df1\u8272"
 
-    invoke-static {p0, v3, v4}, Lcom/topstack/kilonotes/darkmode/DarkMode;->str(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2, v3}, Lcom/topstack/kilonotes/darkmode/DarkMode;->str(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    filled-new-array {v1, v2, v3}, [Ljava/lang/String;
+    const/4 v3, 0x2
 
-    move-result-object v1
+    aput-object v2, v1, v3
 
     .line 118
     new-instance v2, Landroid/app/AlertDialog$Builder;
@@ -523,18 +534,18 @@
     invoke-virtual {v2, p0, v0}, Landroid/app/AlertDialog$Builder;->setNegativeButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
     .line 129
-    :try_start_4f
+    :try_start_56
     invoke-virtual {v2}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
-    :try_end_52
-    .catchall {:try_start_4f .. :try_end_52} :catchall_53
+    :try_end_59
+    .catchall {:try_start_56 .. :try_end_59} :catchall_5a
 
-    goto :goto_54
+    goto :goto_5b
 
-    :catchall_53
+    :catchall_5a
     move-exception p0
 
     .line 130
-    :goto_54
+    :goto_5b
     return-void
 .end method
 

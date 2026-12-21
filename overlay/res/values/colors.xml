@@ -941,4 +941,5 @@
     <color name="dm_ffdef0">#ffffdef0</color>
     <color name="dm_ffeacc">#ffffeacc</color>
     <color name="dm_fff7eb">#fffff7eb</color>
+    <color name="switch_track_off">#ffe6e6e8</color>
 </resources>

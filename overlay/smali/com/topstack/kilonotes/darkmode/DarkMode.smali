@@ -487,7 +487,9 @@
     .line 118
     new-instance v2, Landroid/app/AlertDialog$Builder;
 
-    invoke-direct {v2, p0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
+    const v3, 0x1030226
+
+    invoke-direct {v2, p0, v3}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;I)V
 
     .line 119
     const-string v3, "dark_mode_title"
@@ -521,18 +523,18 @@
     invoke-virtual {v2, p0, v0}, Landroid/app/AlertDialog$Builder;->setNegativeButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
     .line 129
-    :try_start_4c
+    :try_start_4f
     invoke-virtual {v2}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
-    :try_end_4f
-    .catchall {:try_start_4c .. :try_end_4f} :catchall_50
+    :try_end_52
+    .catchall {:try_start_4f .. :try_end_52} :catchall_53
 
-    goto :goto_51
+    goto :goto_54
 
-    :catchall_50
+    :catchall_53
     move-exception p0
 
     .line 130
-    :goto_51
+    :goto_54
     return-void
 .end method
 

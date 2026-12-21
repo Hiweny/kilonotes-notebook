@@ -370,4 +370,5 @@
     <color name="white_79">#c91b1c20</color>
     <color name="white_92">#eb1b1c20</color>
     <color name="white_97">#f71b1c20</color>
+    <color name="switch_track_off">#ff3a3b41</color>
 </resources>

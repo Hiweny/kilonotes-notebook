@@ -2,6 +2,6 @@
 <shape android:shape="oval" android:useLevel="false"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <size android:height="@dimen/dp_30" android:width="@dimen/dp_30" />
-    <stroke android:width="@dimen/dp_3" android:color="@color/surface_bg" />
+    <stroke android:width="@dimen/dp_3" android:color="@color/switch_track_off" />
     <solid android:color="@android:color/white" />
 </shape>

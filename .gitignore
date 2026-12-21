@@ -1,0 +1,5 @@
+*.apk
+base/
+src/
+dist/
+apktool.jar

@@ -51,7 +51,7 @@
 .method static constructor <clinit>()V
     .registers 1
 
-    .line 39
+    .line 44
     const/16 v0, 0x14
 
     new-array v0, v0, [F
@@ -60,14 +60,14 @@
 
     sput-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->NIGHT_MATRIX:[F
 
-    .line 48
+    .line 53
     new-instance v0, Ljava/util/WeakHashMap;
 
     invoke-direct {v0}, Ljava/util/WeakHashMap;-><init>()V
 
     sput-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sPaperCache:Ljava/util/WeakHashMap;
 
-    .line 49
+    .line 54
     new-instance v0, Ljava/util/WeakHashMap;
 
     invoke-direct {v0}, Ljava/util/WeakHashMap;-><init>()V
@@ -104,7 +104,7 @@
 .method public constructor <init>()V
     .registers 1
 
-    .line 31
+    .line 32
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
@@ -113,7 +113,7 @@
 .method public static adaptInkColor(I)I
     .registers 9
 
-    .line 214
+    .line 219
     invoke-static {}, Lcom/topstack/kilonotes/darkmode/DarkMode;->isNightGlobal()Z
 
     move-result v0
@@ -122,29 +122,29 @@
 
     return p0
 
-    .line 216
+    .line 221
     :cond_7
     :try_start_7
     invoke-static {p0}, Landroid/graphics/Color;->alpha(I)I
 
     move-result v0
 
-    .line 217
+    .line 222
     invoke-static {p0}, Landroid/graphics/Color;->red(I)I
 
     move-result v1
 
-    .line 218
+    .line 223
     invoke-static {p0}, Landroid/graphics/Color;->green(I)I
 
     move-result v2
 
-    .line 219
+    .line 224
     invoke-static {p0}, Landroid/graphics/Color;->blue(I)I
 
     move-result v3
 
-    .line 220
+    .line 225
     invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
 
     move-result v4
@@ -153,7 +153,7 @@
 
     move-result v4
 
-    .line 221
+    .line 226
     invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
 
     move-result v5
@@ -162,10 +162,10 @@
 
     move-result v5
 
-    .line 222
+    .line 227
     sub-int/2addr v4, v5
 
-    .line 223
+    .line 228
     mul-int/lit8 v5, v1, 0x4d
 
     mul-int/lit16 v6, v2, 0x96
@@ -178,14 +178,14 @@
 
     shr-int/lit8 v5, v5, 0x8
 
-    .line 224
+    .line 229
     const/16 v6, 0x24
 
     const/16 v7, 0xff
 
     if-ge v4, v6, :cond_4d
 
-    .line 226
+    .line 231
     int-to-float v1, v5
 
     const v2, 0x3f428f5c    # 0.76f
@@ -196,12 +196,12 @@
 
     rsub-int v1, v1, 0xe9
 
-    .line 227
+    .line 232
     if-gez v1, :cond_44
 
     const/4 v1, 0x0
 
-    .line 228
+    .line 233
     :cond_44
     if-le v1, v7, :cond_47
 
@@ -210,7 +210,7 @@
     :cond_47
     move v7, v1
 
-    .line 229
+    .line 234
     :goto_48
     invoke-static {v0, v7, v7, v7}, Landroid/graphics/Color;->argb(IIII)I
 
@@ -218,37 +218,37 @@
 
     return p0
 
-    .line 231
+    .line 236
     :cond_4d
     const/16 v4, 0xa5
 
     if-ge v5, v4, :cond_61
 
-    .line 232
+    .line 237
     sub-int/2addr v4, v5
 
-    .line 233
+    .line 238
     add-int/2addr v1, v4
 
     invoke-static {v7, v1}, Ljava/lang/Math;->min(II)I
 
     move-result v1
 
-    .line 234
+    .line 239
     add-int/2addr v2, v4
 
     invoke-static {v7, v2}, Ljava/lang/Math;->min(II)I
 
     move-result v2
 
-    .line 235
+    .line 240
     add-int/2addr v3, v4
 
     invoke-static {v7, v3}, Ljava/lang/Math;->min(II)I
 
     move-result v3
 
-    .line 237
+    .line 242
     :cond_61
     invoke-static {v0, v1, v2, v3}, Landroid/graphics/Color;->argb(IIII)I
 
@@ -258,18 +258,18 @@
 
     return p0
 
-    .line 238
+    .line 243
     :catchall_66
     move-exception v0
 
-    .line 239
+    .line 244
     return p0
 .end method
 
 .method public static adaptPaperColor(I)I
     .registers 7
 
-    .line 249
+    .line 254
     invoke-static {}, Lcom/topstack/kilonotes/darkmode/DarkMode;->isNightGlobal()Z
 
     move-result v0
@@ -278,29 +278,29 @@
 
     return p0
 
-    .line 251
+    .line 256
     :cond_7
     :try_start_7
     invoke-static {p0}, Landroid/graphics/Color;->alpha(I)I
 
     move-result v0
 
-    .line 252
+    .line 257
     invoke-static {p0}, Landroid/graphics/Color;->red(I)I
 
     move-result v1
 
-    .line 253
+    .line 258
     invoke-static {p0}, Landroid/graphics/Color;->green(I)I
 
     move-result v2
 
-    .line 254
+    .line 259
     invoke-static {p0}, Landroid/graphics/Color;->blue(I)I
 
     move-result v3
 
-    .line 255
+    .line 260
     invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
 
     move-result v4
@@ -309,7 +309,7 @@
 
     move-result v4
 
-    .line 256
+    .line 261
     invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
 
     move-result v5
@@ -318,7 +318,7 @@
 
     move-result v5
 
-    .line 257
+    .line 262
     sub-int/2addr v4, v5
 
     const/16 v5, 0x28
@@ -327,7 +327,7 @@
 
     return p0
 
-    .line 258
+    .line 263
     :cond_2d
     mul-int/lit8 v1, v1, 0x4d
 
@@ -341,7 +341,7 @@
 
     shr-int/lit8 v1, v1, 0x8
 
-    .line 259
+    .line 264
     mul-int/lit8 v1, v1, 0x4
 
     div-int/lit8 v1, v1, 0x5
@@ -352,7 +352,7 @@
 
     move-result v1
 
-    .line 260
+    .line 265
     invoke-static {v0, v1, v1, v1}, Landroid/graphics/Color;->argb(IIII)I
 
     move-result p0
@@ -361,30 +361,30 @@
 
     return p0
 
-    .line 261
+    .line 266
     :catchall_46
     move-exception v0
 
-    .line 262
+    .line 267
     return p0
 .end method
 
 .method public static applyBottomSheet(Landroid/view/View;)V
     .registers 6
 
-    .line 411
+    .line 425
     if-nez p0, :cond_3
 
     return-void
 
-    .line 412
+    .line 426
     :cond_3
     :try_start_3
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    .line 413
+    .line 427
     invoke-static {v0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->isNight(Landroid/content/Context;)Z
 
     move-result v1
@@ -393,7 +393,7 @@
 
     return-void
 
-    .line 414
+    .line 428
     :cond_e
     invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -411,17 +411,17 @@
 
     move-result v1
 
-    .line 415
+    .line 429
     nop
 
-    .line 416
+    .line 430
     nop
 
-    .line 417
+    .line 431
     :goto_20
     if-eqz p0, :cond_3b
 
-    .line 418
+    .line 432
     if-eqz v1, :cond_2b
 
     invoke-virtual {p0}, Landroid/view/View;->getId()I
@@ -432,7 +432,7 @@
 
     goto :goto_3c
 
-    .line 419
+    .line 433
     :cond_2b
     invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
@@ -444,7 +444,7 @@
 
     goto :goto_3b
 
-    .line 420
+    .line 434
     :cond_34
     invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
@@ -454,109 +454,131 @@
 
     goto :goto_20
 
-    .line 422
+    .line 436
     :cond_3b
     :goto_3b
     const/4 p0, 0x0
 
     :goto_3c
-    if-eqz p0, :cond_7a
+    if-eqz p0, :cond_41
 
-    .line 423
-    new-instance v1, Landroid/graphics/drawable/GradientDrawable;
+    invoke-static {p0, v0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->applySheetBackground(Landroid/view/View;Landroid/content/Context;)V
+    :try_end_41
+    .catchall {:try_start_3 .. :try_end_41} :catchall_42
 
-    invoke-direct {v1}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
+    .line 438
+    :cond_41
+    goto :goto_43
 
-    .line 424
-    const v2, -0xe4e3e0
-
-    invoke-virtual {v1, v2}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
-
-    .line 425
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object v0
-
-    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
-
-    const/high16 v2, 0x41900000    # 18.0f
-
-    mul-float v0, v0, v2
-
-    .line 426
-    const/16 v2, 0x8
-
-    new-array v2, v2, [F
-
-    const/4 v3, 0x0
-
-    aput v0, v2, v3
-
-    const/4 v3, 0x1
-
-    aput v0, v2, v3
-
-    const/4 v3, 0x2
-
-    aput v0, v2, v3
-
-    const/4 v3, 0x3
-
-    aput v0, v2, v3
-
-    const/4 v0, 0x4
-
-    const/4 v3, 0x0
-
-    aput v3, v2, v0
-
-    const/4 v0, 0x5
-
-    aput v3, v2, v0
-
-    const/4 v0, 0x6
-
-    aput v3, v2, v0
-
-    const/4 v0, 0x7
-
-    aput v3, v2, v0
-
-    invoke-virtual {v1, v2}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadii([F)V
-
-    .line 427
-    invoke-virtual {p0, v1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-    :try_end_7a
-    .catchall {:try_start_3 .. :try_end_7a} :catchall_7b
-
-    .line 430
-    :cond_7a
-    goto :goto_7c
-
-    .line 429
-    :catchall_7b
+    .line 437
+    :catchall_42
     move-exception p0
 
-    .line 431
-    :goto_7c
+    .line 439
+    :goto_43
     return-void
 .end method
 
 .method public static applyDoodleFilter(Landroid/graphics/Paint;Landroid/content/Context;)V
     .registers 2
 
-    .line 455
+    .line 483
+    return-void
+.end method
+
+.method private static applySheetBackground(Landroid/view/View;Landroid/content/Context;)V
+    .registers 5
+
+    .line 415
+    if-eqz p0, :cond_42
+
+    if-nez p1, :cond_5
+
+    goto :goto_42
+
+    .line 416
+    :cond_5
+    new-instance v0, Landroid/graphics/drawable/GradientDrawable;
+
+    invoke-direct {v0}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
+
+    .line 417
+    const v1, -0xe4e3e0
+
+    invoke-virtual {v0, v1}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
+
+    .line 418
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
+
+    const/high16 v1, 0x41900000    # 18.0f
+
+    mul-float p1, p1, v1
+
+    .line 419
+    const/16 v1, 0x8
+
+    new-array v1, v1, [F
+
+    const/4 v2, 0x0
+
+    aput p1, v1, v2
+
+    const/4 v2, 0x1
+
+    aput p1, v1, v2
+
+    const/4 v2, 0x2
+
+    aput p1, v1, v2
+
+    const/4 v2, 0x3
+
+    aput p1, v1, v2
+
+    const/4 p1, 0x4
+
+    const/4 v2, 0x0
+
+    aput v2, v1, p1
+
+    const/4 p1, 0x5
+
+    aput v2, v1, p1
+
+    const/4 p1, 0x6
+
+    aput v2, v1, p1
+
+    const/4 p1, 0x7
+
+    aput v2, v1, p1
+
+    invoke-virtual {v0, v1}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadii([F)V
+
+    .line 420
+    invoke-virtual {p0, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    .line 421
+    return-void
+
+    .line 415
+    :cond_42
+    :goto_42
     return-void
 .end method
 
 .method public static attachSettingRow(Landroid/view/View;)V
     .registers 12
 
-    .line 145
+    .line 150
     const-string v0, "id"
 
     :try_start_2
@@ -564,7 +586,7 @@
 
     move-result-object v1
 
-    .line 146
+    .line 151
     invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
@@ -579,12 +601,12 @@
 
     move-result v2
 
-    .line 147
+    .line 152
     if-nez v2, :cond_17
 
     return-void
 
-    .line 149
+    .line 154
     :cond_17
     const/4 v3, 0x7
 
@@ -632,7 +654,7 @@
 
     aput-object v5, v4, v9
 
-    .line 150
+    .line 155
     nop
 
     :goto_3e
@@ -642,7 +664,7 @@
     :try_end_42
     .catchall {:try_start_2 .. :try_end_42} :catchall_af
 
-    .line 152
+    .line 157
     :try_start_42
     invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -656,15 +678,15 @@
 
     move-result v5
 
-    .line 153
+    .line 158
     if-eqz v5, :cond_5b
 
-    .line 154
+    .line 159
     invoke-virtual {p0, v5}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v5
 
-    .line 155
+    .line 160
     if-eqz v5, :cond_5b
 
     const/16 v9, 0x8
@@ -673,33 +695,33 @@
     :try_end_5b
     .catchall {:try_start_42 .. :try_end_5b} :catchall_5c
 
-    .line 158
+    .line 163
     :cond_5b
     goto :goto_5d
 
-    .line 157
+    .line 162
     :catchall_5c
     move-exception v5
 
-    .line 150
+    .line 155
     :goto_5d
     add-int/lit8 v6, v6, 0x1
 
     goto :goto_3e
 
-    .line 160
+    .line 165
     :cond_60
     :try_start_60
     invoke-virtual {p0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v2
 
-    .line 161
+    .line 166
     if-nez v2, :cond_67
 
     return-void
 
-    .line 162
+    .line 167
     :cond_67
     invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -715,25 +737,25 @@
 
     move-result v0
 
-    .line 163
+    .line 168
     if-eqz v0, :cond_a6
 
-    .line 164
+    .line 169
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object p0
 
-    .line 165
+    .line 170
     instance-of v0, p0, Landroid/widget/TextView;
 
     if-eqz v0, :cond_a6
 
-    .line 166
+    .line 171
     invoke-static {v1}, Lcom/topstack/kilonotes/darkmode/DarkMode;->getMode(Landroid/content/Context;)I
 
     move-result v0
 
-    .line 167
+    .line 172
     if-ne v0, v7, :cond_8e
 
     const-string v0, "dark_mode_light"
@@ -746,7 +768,7 @@
 
     goto :goto_a1
 
-    .line 168
+    .line 173
     :cond_8e
     if-ne v0, v8, :cond_99
 
@@ -760,7 +782,7 @@
 
     goto :goto_a1
 
-    .line 169
+    .line 174
     :cond_99
     const-string v0, "dark_mode_follow_system"
 
@@ -770,13 +792,13 @@
 
     move-result-object v0
 
-    .line 170
+    .line 175
     :goto_a1
     check-cast p0, Landroid/widget/TextView;
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 173
+    .line 178
     :cond_a6
     new-instance p0, Lcom/topstack/kilonotes/darkmode/DarkMode$1;
 
@@ -786,14 +808,14 @@
     :try_end_ae
     .catchall {:try_start_60 .. :try_end_ae} :catchall_af
 
-    .line 180
+    .line 185
     goto :goto_b0
 
-    .line 179
+    .line 184
     :catchall_af
     move-exception p0
 
-    .line 181
+    .line 186
     :goto_b0
     return-void
 .end method
@@ -801,7 +823,7 @@
 .method private static clampi(I)I
     .registers 2
 
-    .line 244
+    .line 249
     if-gez p0, :cond_4
 
     const/4 p0, 0x0
@@ -820,19 +842,42 @@
     return p0
 .end method
 
+.method public static dp(F)I
+    .registers 2
+
+    .line 34
+    invoke-static {}, Landroid/content/res/Resources;->getSystem()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
+
+    mul-float p0, p0, v0
+
+    invoke-static {p0}, Ljava/lang/Math;->round(F)I
+
+    move-result p0
+
+    return p0
+.end method
+
 .method public static drawInsertable(LM6/a;Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
     .registers 6
 
-    .line 387
+    .line 392
     if-nez p0, :cond_3
 
     return-void
 
-    .line 388
+    .line 393
     :cond_3
     nop
 
-    .line 390
+    .line 395
     const/4 v0, 0x0
 
     :try_start_5
@@ -848,7 +893,7 @@
 
     if-eqz v1, :cond_28
 
-    .line 391
+    .line 396
     invoke-static {}, Lcom/topstack/kilonotes/darkmode/DarkMode;->inkPaint()Landroid/graphics/Paint;
 
     move-result-object v1
@@ -861,54 +906,54 @@
     :try_end_1a
     .catchall {:try_start_5 .. :try_end_1a} :catchall_29
 
-    .line 393
+    .line 398
     :try_start_1a
     invoke-virtual {p0, p1, p2}, LM6/a;->b(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
     :try_end_1d
     .catchall {:try_start_1a .. :try_end_1d} :catchall_23
 
-    .line 395
+    .line 400
     :try_start_1d
     invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    .line 396
+    .line 401
     nop
 
-    .line 397
+    .line 402
     const/4 v0, 0x1
 
     goto :goto_28
 
-    .line 395
+    .line 400
     :catchall_23
     move-exception v2
 
     invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    .line 396
+    .line 401
     throw v2
     :try_end_28
     .catchall {:try_start_1d .. :try_end_28} :catchall_29
 
-    .line 401
+    .line 406
     :cond_28
     :goto_28
     goto :goto_2b
 
-    .line 399
+    .line 404
     :catchall_29
     move-exception v1
 
-    .line 400
+    .line 405
     nop
 
-    .line 402
+    .line 407
     :goto_2b
     if-nez v0, :cond_30
 
     invoke-virtual {p0, p1, p2}, LM6/a;->b(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
-    .line 403
+    .line 408
     :cond_30
     return-void
 .end method
@@ -916,7 +961,7 @@
 .method public static ensureFirstRunSkipped(Landroid/content/Context;)V
     .registers 8
 
-    .line 100
+    .line 105
     const-string v0, "policy_alert"
 
     const-string v1, "agree_user_privacy"
@@ -925,7 +970,7 @@
 
     return-void
 
-    .line 102
+    .line 107
     :cond_7
     const/4 v2, 0x0
 
@@ -936,7 +981,7 @@
 
     move-result-object v3
 
-    .line 103
+    .line 108
     invoke-interface {v3, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result v4
@@ -956,7 +1001,7 @@
 
     if-eqz v4, :cond_2c
 
-    .line 104
+    .line 109
     :cond_1d
     invoke-interface {v3}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
@@ -966,7 +1011,7 @@
 
     move-result-object v1
 
-    .line 105
+    .line 110
     invoke-interface {v1, v6, v2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
 
     move-result-object v1
@@ -975,15 +1020,15 @@
     :try_end_2c
     .catchall {:try_start_17 .. :try_end_2c} :catchall_2d
 
-    .line 108
+    .line 113
     :cond_2c
     goto :goto_2e
 
-    .line 107
+    .line 112
     :catchall_2d
     move-exception v1
 
-    .line 110
+    .line 115
     :goto_2e
     :try_start_2e
     const-string v1, "device_config"
@@ -992,14 +1037,14 @@
 
     move-result-object p0
 
-    .line 111
+    .line 116
     invoke-interface {p0, v0}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
 
     move-result v1
 
     if-nez v1, :cond_47
 
-    .line 112
+    .line 117
     invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
 
     move-result-object p0
@@ -1014,15 +1059,15 @@
     :try_end_47
     .catchall {:try_start_2e .. :try_end_47} :catchall_48
 
-    .line 115
+    .line 120
     :cond_47
     goto :goto_49
 
-    .line 114
+    .line 119
     :catchall_48
     move-exception p0
 
-    .line 116
+    .line 121
     :goto_49
     return-void
 .end method
@@ -1030,7 +1075,7 @@
 .method private static findActivity(Landroid/content/Context;)Landroid/app/Activity;
     .registers 3
 
-    .line 135
+    .line 140
     nop
 
     :goto_1
@@ -1038,7 +1083,7 @@
 
     if-eqz p0, :cond_17
 
-    .line 136
+    .line 141
     instance-of v1, p0, Landroid/app/Activity;
 
     if-eqz v1, :cond_b
@@ -1047,7 +1092,7 @@
 
     return-object p0
 
-    .line 137
+    .line 142
     :cond_b
     instance-of v1, p0, Landroid/content/ContextWrapper;
 
@@ -1061,11 +1106,11 @@
 
     goto :goto_1
 
-    .line 138
+    .line 143
     :cond_16
     return-object v0
 
-    .line 140
+    .line 145
     :cond_17
     return-object v0
 .end method
@@ -1073,7 +1118,7 @@
 .method public static getMode(Landroid/content/Context;)I
     .registers 3
 
-    .line 53
+    .line 58
     const/4 v0, 0x0
 
     :try_start_1
@@ -1083,7 +1128,7 @@
 
     move-result-object p0
 
-    .line 54
+    .line 59
     const-string v1, "mode"
 
     invoke-interface {p0, v1, v0}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
@@ -1094,40 +1139,40 @@
 
     return p0
 
-    .line 55
+    .line 60
     :catchall_e
     move-exception p0
 
-    .line 56
+    .line 61
     return v0
 .end method
 
 .method public static inkPaint()Landroid/graphics/Paint;
     .registers 2
 
-    .line 272
+    .line 277
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sInkLayerPaint:Landroid/graphics/Paint;
 
     if-nez v0, :cond_14
 
-    .line 273
+    .line 278
     new-instance v0, Landroid/graphics/Paint;
 
     invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
 
     sput-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sInkLayerPaint:Landroid/graphics/Paint;
 
-    .line 274
+    .line 279
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setDither(Z)V
 
-    .line 275
+    .line 280
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sInkLayerPaint:Landroid/graphics/Paint;
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
-    .line 277
+    .line 282
     :cond_14
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sInkLayerPaint:Landroid/graphics/Paint;
 
@@ -1149,7 +1194,7 @@
     :goto_22
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
 
-    .line 278
+    .line 283
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sInkLayerPaint:Landroid/graphics/Paint;
 
     return-object v0
@@ -1158,12 +1203,12 @@
 .method public static isNight(Landroid/content/Context;)Z
     .registers 5
 
-    .line 61
+    .line 66
     if-nez p0, :cond_4
 
     sget-object p0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sApp:Landroid/content/Context;
 
-    .line 62
+    .line 67
     :cond_4
     const/4 v0, 0x0
 
@@ -1171,13 +1216,13 @@
 
     return v0
 
-    .line 63
+    .line 68
     :cond_8
     invoke-static {p0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->getMode(Landroid/content/Context;)I
 
     move-result v1
 
-    .line 64
+    .line 69
     const/4 v2, 0x2
 
     const/4 v3, 0x1
@@ -1186,13 +1231,13 @@
 
     return v3
 
-    .line 65
+    .line 70
     :cond_11
     if-ne v1, v3, :cond_14
 
     return v0
 
-    .line 67
+    .line 72
     :cond_14
     :try_start_14
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
@@ -1218,18 +1263,18 @@
     :cond_25
     return v0
 
-    .line 68
+    .line 73
     :catchall_26
     move-exception p0
 
-    .line 69
+    .line 74
     return v0
 .end method
 
 .method private static isNightGlobal()Z
     .registers 1
 
-    .line 74
+    .line 79
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sApp:Landroid/content/Context;
 
     if-eqz v0, :cond_e
@@ -1256,7 +1301,7 @@
 .method private static nightFilter()Landroid/graphics/ColorMatrixColorFilter;
     .registers 3
 
-    .line 267
+    .line 272
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sNightFilter:Landroid/graphics/ColorMatrixColorFilter;
 
     if-nez v0, :cond_12
@@ -1273,7 +1318,7 @@
 
     sput-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sNightFilter:Landroid/graphics/ColorMatrixColorFilter;
 
-    .line 268
+    .line 273
     :cond_12
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sNightFilter:Landroid/graphics/ColorMatrixColorFilter;
 
@@ -1283,7 +1328,7 @@
 .method public static paperBitmap(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
     .registers 15
 
-    .line 337
+    .line 342
     invoke-static {}, Lcom/topstack/kilonotes/darkmode/DarkMode;->isNightGlobal()Z
 
     move-result v0
@@ -1298,13 +1343,13 @@
 
     goto/16 :goto_a9
 
-    .line 338
+    .line 343
     :cond_e
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sAdaptedPaperCache:Ljava/util/WeakHashMap;
 
     monitor-enter v0
 
-    .line 339
+    .line 344
     :try_start_11
     invoke-virtual {v0, p0}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1312,7 +1357,7 @@
 
     check-cast v1, Landroid/graphics/Bitmap;
 
-    .line 340
+    .line 345
     if-eqz v1, :cond_21
 
     invoke-virtual {v1}, Landroid/graphics/Bitmap;->isRecycled()Z
@@ -1325,34 +1370,34 @@
 
     return-object v1
 
-    .line 341
+    .line 346
     :cond_21
     monitor-exit v0
     :try_end_22
     .catchall {:try_start_11 .. :try_end_22} :catchall_a6
 
-    .line 343
+    .line 348
     :try_start_22
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v0
 
-    .line 344
+    .line 349
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v9
 
-    .line 345
+    .line 350
     sget-object v1, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
     invoke-static {v0, v9, v1}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
 
     move-result-object v10
 
-    .line 346
+    .line 351
     new-array v11, v0, [I
 
-    .line 347
+    .line 352
     const/4 v12, 0x0
 
     const/4 v13, 0x0
@@ -1360,7 +1405,7 @@
     :goto_34
     if-ge v13, v9, :cond_99
 
-    .line 348
+    .line 353
     const/4 v3, 0x0
 
     const/4 v5, 0x0
@@ -1379,26 +1424,26 @@
 
     invoke-virtual/range {v1 .. v8}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
-    .line 349
+    .line 354
     const/4 v1, 0x0
 
     :goto_42
     if-ge v1, v0, :cond_8b
 
-    .line 350
+    .line 355
     aget v2, v11, v1
 
-    .line 351
+    .line 356
     invoke-static {v2}, Landroid/graphics/Color;->alpha(I)I
 
     move-result v3
 
-    .line 352
+    .line 357
     if-nez v3, :cond_4d
 
     goto :goto_88
 
-    .line 353
+    .line 358
     :cond_4d
     invoke-static {v2}, Landroid/graphics/Color;->red(I)I
 
@@ -1412,7 +1457,7 @@
 
     move-result v2
 
-    .line 354
+    .line 359
     invoke-static {v5, v2}, Ljava/lang/Math;->max(II)I
 
     move-result v6
@@ -1421,7 +1466,7 @@
 
     move-result v6
 
-    .line 355
+    .line 360
     invoke-static {v5, v2}, Ljava/lang/Math;->min(II)I
 
     move-result v7
@@ -1430,14 +1475,14 @@
 
     move-result v7
 
-    .line 356
+    .line 361
     sub-int/2addr v6, v7
 
     const/16 v7, 0x28
 
     if-ge v6, v7, :cond_88
 
-    .line 357
+    .line 362
     mul-int/lit8 v4, v4, 0x4d
 
     mul-int/lit16 v5, v5, 0x96
@@ -1450,7 +1495,7 @@
 
     shr-int/lit8 v2, v4, 0x8
 
-    .line 358
+    .line 363
     mul-int/lit8 v2, v2, 0x4
 
     div-int/lit8 v2, v2, 0x5
@@ -1461,21 +1506,21 @@
 
     move-result v2
 
-    .line 359
+    .line 364
     invoke-static {v3, v2, v2, v2}, Landroid/graphics/Color;->argb(IIII)I
 
     move-result v2
 
     aput v2, v11, v1
 
-    .line 349
+    .line 354
     :cond_88
     :goto_88
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_42
 
-    .line 362
+    .line 367
     :cond_8b
     const/4 v3, 0x0
 
@@ -1495,12 +1540,12 @@
 
     invoke-virtual/range {v1 .. v8}, Landroid/graphics/Bitmap;->setPixels([IIIIIII)V
 
-    .line 347
+    .line 352
     add-int/lit8 v13, v13, 0x1
 
     goto :goto_34
 
-    .line 364
+    .line 369
     :cond_99
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sAdaptedPaperCache:Ljava/util/WeakHashMap;
 
@@ -1508,17 +1553,17 @@
     :try_end_9c
     .catchall {:try_start_22 .. :try_end_9c} :catchall_a4
 
-    .line 365
+    .line 370
     :try_start_9c
     invoke-virtual {v0, p0, v10}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 366
+    .line 371
     monitor-exit v0
 
-    .line 367
+    .line 372
     return-object v10
 
-    .line 366
+    .line 371
     :catchall_a1
     move-exception v1
 
@@ -1531,14 +1576,14 @@
     :try_end_a4
     .catchall {:try_start_a3 .. :try_end_a4} :catchall_a4
 
-    .line 368
+    .line 373
     :catchall_a4
     move-exception v0
 
-    .line 369
+    .line 374
     return-object p0
 
-    .line 341
+    .line 346
     :catchall_a6
     move-exception p0
 
@@ -1549,7 +1594,7 @@
 
     throw p0
 
-    .line 337
+    .line 342
     :cond_a9
     :goto_a9
     return-object p0
@@ -1558,29 +1603,29 @@
 .method public static paperPaint(Landroid/graphics/Bitmap;)Landroid/graphics/Paint;
     .registers 3
 
-    .line 375
+    .line 380
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sPaperPaint:Landroid/graphics/Paint;
 
     if-nez v0, :cond_14
 
-    .line 376
+    .line 381
     new-instance v0, Landroid/graphics/Paint;
 
     invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
 
     sput-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sPaperPaint:Landroid/graphics/Paint;
 
-    .line 377
+    .line 382
     const/4 v1, 0x1
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setDither(Z)V
 
-    .line 378
+    .line 383
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sPaperPaint:Landroid/graphics/Paint;
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setFilterBitmap(Z)V
 
-    .line 380
+    .line 385
     :cond_14
     invoke-static {}, Lcom/topstack/kilonotes/darkmode/DarkMode;->isNightGlobal()Z
 
@@ -1603,13 +1648,13 @@
     :cond_25
     const/4 p0, 0x0
 
-    .line 381
+    .line 386
     :goto_26
     sget-object v0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sPaperPaint:Landroid/graphics/Paint;
 
     invoke-virtual {v0, p0}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
 
-    .line 382
+    .line 387
     sget-object p0, Lcom/topstack/kilonotes/darkmode/DarkMode;->sPaperPaint:Landroid/graphics/Paint;
 
     return-object p0
@@ -1618,7 +1663,7 @@
 .method public static setMode(Landroid/content/Context;I)V
     .registers 4
 
-    .line 120
+    .line 125
     :try_start_0
     const-string v0, "notebook_dark_mode"
 
@@ -1642,14 +1687,14 @@
     :try_end_14
     .catchall {:try_start_0 .. :try_end_14} :catchall_15
 
-    .line 122
+    .line 127
     goto :goto_16
 
-    .line 121
+    .line 126
     :catchall_15
     move-exception p0
 
-    .line 123
+    .line 128
     :goto_16
     return-void
 .end method
@@ -1657,7 +1702,7 @@
 .method private static shouldFilterPaper(Landroid/graphics/Bitmap;)Z
     .registers 20
 
-    .line 284
+    .line 289
     move-object/from16 v1, p0
 
     if-eqz v1, :cond_10f
@@ -1670,13 +1715,13 @@
 
     goto/16 :goto_10f
 
-    .line 285
+    .line 290
     :cond_c
     sget-object v3, Lcom/topstack/kilonotes/darkmode/DarkMode;->sPaperCache:Ljava/util/WeakHashMap;
 
     monitor-enter v3
 
-    .line 286
+    .line 291
     :try_start_f
     invoke-virtual {v3, v1}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1684,7 +1729,7 @@
 
     check-cast v0, Ljava/lang/Boolean;
 
-    .line 287
+    .line 292
     if-eqz v0, :cond_1d
 
     invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
@@ -1695,27 +1740,27 @@
 
     return v0
 
-    .line 288
+    .line 293
     :cond_1d
     monitor-exit v3
     :try_end_1e
     .catchall {:try_start_f .. :try_end_1e} :catchall_10c
 
-    .line 289
+    .line 294
     nop
 
-    .line 291
+    .line 296
     :try_start_1f
     invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v0
 
-    .line 292
+    .line 297
     invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v3
 
-    .line 293
+    .line 298
     div-int/lit8 v4, v0, 0x24
 
     const/4 v5, 0x1
@@ -1724,20 +1769,20 @@
 
     move-result v4
 
-    .line 294
+    .line 299
     div-int/lit8 v6, v3, 0x24
 
     invoke-static {v5, v6}, Ljava/lang/Math;->max(II)I
 
     move-result v6
 
-    .line 295
+    .line 300
     nop
 
-    .line 296
+    .line 301
     nop
 
-    .line 297
+    .line 302
     const-wide/16 v7, 0x0
 
     const/4 v9, 0x0
@@ -1751,23 +1796,23 @@
     :goto_3c
     if-ge v9, v3, :cond_ba
 
-    .line 298
+    .line 303
     const/4 v13, 0x0
 
     :goto_3f
     if-ge v13, v0, :cond_b1
 
-    .line 299
+    .line 304
     invoke-virtual {v1, v13, v9}, Landroid/graphics/Bitmap;->getPixel(II)I
 
     move-result v14
 
-    .line 300
+    .line 305
     invoke-static {v14}, Landroid/graphics/Color;->alpha(I)I
 
     move-result v15
 
-    .line 301
+    .line 306
     const/16 v5, 0x28
 
     if-ge v15, v5, :cond_55
@@ -1782,7 +1827,7 @@
 
     goto :goto_ab
 
-    .line 302
+    .line 307
     :cond_55
     invoke-static {v14}, Landroid/graphics/Color;->red(I)I
 
@@ -1796,7 +1841,7 @@
 
     move-result v14
 
-    .line 303
+    .line 308
     invoke-static {v2, v14}, Ljava/lang/Math;->max(II)I
 
     move-result v5
@@ -1805,7 +1850,7 @@
 
     move-result v5
 
-    .line 304
+    .line 309
     move/from16 v16, v0
 
     invoke-static {v2, v14}, Ljava/lang/Math;->min(II)I
@@ -1818,7 +1863,7 @@
     :try_end_73
     .catchall {:try_start_1f .. :try_end_73} :catchall_fb
 
-    .line 305
+    .line 310
     sub-int/2addr v5, v0
 
     const/16 v0, 0x28
@@ -1827,7 +1872,7 @@
 
     add-int/lit8 v12, v12, 0x1
 
-    .line 306
+    .line 311
     :cond_7a
     move v0, v11
 
@@ -1869,14 +1914,14 @@
 
     add-double/2addr v7, v11
 
-    .line 307
+    .line 312
     add-int/lit8 v10, v10, 0x1
 
     move v11, v0
 
     move v12, v5
 
-    .line 298
+    .line 303
     :goto_ab
     add-int/2addr v13, v4
 
@@ -1888,7 +1933,7 @@
 
     goto :goto_3f
 
-    .line 297
+    .line 302
     :cond_b1
     move/from16 v16, v0
 
@@ -1904,11 +1949,11 @@
 
     goto :goto_3c
 
-    .line 310
+    .line 315
     :cond_ba
     if-lez v10, :cond_f9
 
-    .line 311
+    .line 316
     int-to-double v2, v11
 
     int-to-double v4, v10
@@ -1919,13 +1964,13 @@
 
     div-double/2addr v2, v4
 
-    .line 312
+    .line 317
     sub-int/2addr v10, v11
 
-    .line 313
+    .line 318
     if-lez v10, :cond_f9
 
-    .line 314
+    .line 319
     int-to-double v4, v12
 
     int-to-double v9, v10
@@ -1936,19 +1981,19 @@
 
     div-double/2addr v4, v9
 
-    .line 315
+    .line 320
     invoke-static {v9, v10}, Ljava/lang/Double;->isNaN(D)Z
 
     div-double/2addr v7, v9
 
-    .line 316
+    .line 321
     const-wide v9, 0x3fd3333333333333L    # 0.3
 
     cmpl-double v0, v2, v9
 
     if-lez v0, :cond_e8
 
-    .line 317
+    .line 322
     const-wide/high16 v2, 0x3fe0000000000000L    # 0.5
 
     cmpl-double v0, v4, v2
@@ -1964,7 +2009,7 @@
 
     goto :goto_fa
 
-    .line 319
+    .line 324
     :cond_e8
     const-wide v2, 0x3fe199999999999aL    # 0.55
 
@@ -1985,26 +2030,26 @@
 
     goto :goto_fa
 
-    .line 324
+    .line 329
     :cond_f9
     const/4 v2, 0x0
 
     :goto_fa
     goto :goto_fd
 
-    .line 323
+    .line 328
     :catchall_fb
     move-exception v0
 
     const/4 v2, 0x0
 
-    .line 325
+    .line 330
     :goto_fd
     sget-object v4, Lcom/topstack/kilonotes/darkmode/DarkMode;->sPaperCache:Ljava/util/WeakHashMap;
 
     monitor-enter v4
 
-    .line 326
+    .line 331
     :try_start_100
     invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
@@ -2012,13 +2057,13 @@
 
     invoke-virtual {v4, v1, v0}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 327
+    .line 332
     monitor-exit v4
 
-    .line 328
+    .line 333
     return v2
 
-    .line 327
+    .line 332
     :catchall_109
     move-exception v0
 
@@ -2028,7 +2073,7 @@
 
     throw v0
 
-    .line 288
+    .line 293
     :catchall_10c
     move-exception v0
 
@@ -2039,7 +2084,7 @@
 
     throw v0
 
-    .line 284
+    .line 289
     :cond_10f
     :goto_10f
     const/4 v1, 0x0
@@ -2050,28 +2095,28 @@
 .method public static showDialog(Landroid/content/Context;)V
     .registers 6
 
-    .line 184
+    .line 189
     invoke-static {p0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->findActivity(Landroid/content/Context;)Landroid/app/Activity;
 
     move-result-object p0
 
-    .line 185
+    .line 190
     if-nez p0, :cond_7
 
     return-void
 
-    .line 186
+    .line 191
     :cond_7
     invoke-static {p0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->getMode(Landroid/content/Context;)I
 
     move-result v0
 
-    .line 187
+    .line 192
     const/4 v1, 0x3
 
     new-array v1, v1, [Ljava/lang/String;
 
-    .line 188
+    .line 193
     const-string v2, "dark_mode_follow_system"
 
     const-string v3, "\u8ddf\u968f\u7cfb\u7edf"
@@ -2084,7 +2129,7 @@
 
     aput-object v2, v1, v3
 
-    .line 189
+    .line 194
     const-string v2, "dark_mode_light"
 
     const-string v3, "\u6d45\u8272"
@@ -2097,7 +2142,7 @@
 
     aput-object v2, v1, v3
 
-    .line 190
+    .line 195
     const-string v2, "dark_mode_dark"
 
     const-string v3, "\u6df1\u8272"
@@ -2110,7 +2155,7 @@
 
     aput-object v2, v1, v3
 
-    .line 192
+    .line 197
     invoke-static {p0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->isNight(Landroid/content/Context;)Z
 
     move-result v2
@@ -2121,17 +2166,17 @@
 
     goto :goto_3c
 
-    .line 193
+    .line 198
     :cond_39
     const v2, 0x10302d2
 
-    .line 194
+    .line 199
     :goto_3c
     new-instance v3, Landroid/app/AlertDialog$Builder;
 
     invoke-direct {v3, p0, v2}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;I)V
 
-    .line 195
+    .line 200
     const-string v2, "dark_mode_title"
 
     const-string v4, "\u6df1\u8272\u6a21\u5f0f"
@@ -2142,14 +2187,14 @@
 
     invoke-virtual {v3, v2}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
 
-    .line 196
+    .line 201
     new-instance v2, Lcom/topstack/kilonotes/darkmode/DarkMode$2;
 
     invoke-direct {v2, p0}, Lcom/topstack/kilonotes/darkmode/DarkMode$2;-><init>(Landroid/app/Activity;)V
 
     invoke-virtual {v3, v1, v0, v2}, Landroid/app/AlertDialog$Builder;->setSingleChoiceItems([Ljava/lang/CharSequence;ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
-    .line 204
+    .line 209
     const-string v0, "dark_mode_cancel"
 
     const-string v1, "\u53d6\u6d88"
@@ -2162,7 +2207,7 @@
 
     invoke-virtual {v3, p0, v0}, Landroid/app/AlertDialog$Builder;->setNegativeButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
 
-    .line 205
+    .line 210
     :try_start_60
     invoke-virtual {v3}, Landroid/app/AlertDialog$Builder;->show()Landroid/app/AlertDialog;
     :try_end_63
@@ -2173,7 +2218,7 @@
     :catchall_64
     move-exception p0
 
-    .line 206
+    .line 211
     :goto_65
     return-void
 .end method
@@ -2181,7 +2226,7 @@
 .method private static str(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     .registers 6
 
-    .line 127
+    .line 132
     :try_start_0
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -2197,7 +2242,7 @@
 
     move-result p1
 
-    .line 128
+    .line 133
     if-eqz p1, :cond_15
 
     invoke-virtual {p0, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
@@ -2208,23 +2253,110 @@
 
     return-object p0
 
-    .line 130
+    .line 135
     :cond_15
     goto :goto_17
 
-    .line 129
+    .line 134
     :catchall_16
     move-exception p0
 
-    .line 131
+    .line 136
     :goto_17
     return-object p2
+.end method
+
+.method public static styleWindow(Landroid/view/Window;)V
+    .registers 6
+
+    .line 444
+    if-nez p0, :cond_3
+
+    return-void
+
+    .line 445
+    :cond_3
+    :try_start_3
+    invoke-virtual {p0}, Landroid/view/Window;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    .line 446
+    if-nez v0, :cond_a
+
+    return-void
+
+    .line 447
+    :cond_a
+    invoke-static {v0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->isNight(Landroid/content/Context;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_11
+
+    return-void
+
+    .line 448
+    :cond_11
+    invoke-static {p0, v0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->styleWindow(Landroid/view/Window;Landroid/content/Context;)V
+
+    .line 449
+    invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    move-result-object p0
+
+    .line 450
+    if-eqz p0, :cond_35
+
+    .line 451
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    const-string v2, "design_bottom_sheet"
+
+    const-string v3, "id"
+
+    invoke-virtual {v0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v2, v3, v4}, Landroid/content/res/Resources;->getIdentifier(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+
+    move-result v1
+
+    .line 452
+    if-eqz v1, :cond_35
+
+    .line 453
+    invoke-virtual {p0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p0
+
+    .line 454
+    if-eqz p0, :cond_35
+
+    invoke-static {p0, v0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->applySheetBackground(Landroid/view/View;Landroid/content/Context;)V
+    :try_end_35
+    .catchall {:try_start_3 .. :try_end_35} :catchall_36
+
+    .line 458
+    :cond_35
+    goto :goto_37
+
+    .line 457
+    :catchall_36
+    move-exception p0
+
+    .line 459
+    :goto_37
+    return-void
 .end method
 
 .method public static styleWindow(Landroid/view/Window;Landroid/content/Context;)V
     .registers 3
 
-    .line 435
+    .line 463
     if-eqz p0, :cond_3b
 
     if-eqz p1, :cond_3b
@@ -2238,53 +2370,53 @@
 
     goto :goto_3b
 
-    .line 436
+    .line 464
     :cond_b
     const/high16 p1, -0x80000000
 
     invoke-virtual {p0, p1}, Landroid/view/Window;->addFlags(I)V
 
-    .line 437
+    .line 465
     const p1, -0xe4e3e0
 
     invoke-virtual {p0, p1}, Landroid/view/Window;->setNavigationBarColor(I)V
 
-    .line 438
+    .line 466
     sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v0, 0x1e
 
     if-lt p1, v0, :cond_29
 
-    .line 439
+    .line 467
     invoke-virtual {p0}, Landroid/view/Window;->getInsetsController()Landroid/view/WindowInsetsController;
 
     move-result-object p0
 
-    .line 440
+    .line 468
     if-eqz p0, :cond_28
 
-    .line 441
+    .line 469
     const/4 p1, 0x0
 
     const/16 v0, 0x10
 
     invoke-interface {p0, p1, v0}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
 
-    .line 443
+    .line 471
     :cond_28
     goto :goto_38
 
-    .line 444
+    .line 472
     :cond_29
     invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
     move-result-object p0
 
-    .line 445
+    .line 473
     if-eqz p0, :cond_38
 
-    .line 446
+    .line 474
     invoke-virtual {p0}, Landroid/view/View;->getSystemUiVisibility()I
 
     move-result p1
@@ -2295,20 +2427,20 @@
     :try_end_38
     .catchall {:try_start_4 .. :try_end_38} :catchall_39
 
-    .line 450
+    .line 478
     :cond_38
     :goto_38
     goto :goto_3a
 
-    .line 449
+    .line 477
     :catchall_39
     move-exception p0
 
-    .line 451
+    .line 479
     :goto_3a
     return-void
 
-    .line 435
+    .line 463
     :cond_3b
     :goto_3b
     return-void
@@ -2317,7 +2449,7 @@
 .method public static wrap(Landroid/content/Context;)Landroid/content/Context;
     .registers 4
 
-    .line 79
+    .line 84
     if-eqz p0, :cond_17
 
     :try_start_2
@@ -2347,44 +2479,44 @@
 
     goto :goto_17
 
-    .line 80
+    .line 85
     :catchall_15
     move-exception v0
 
     goto :goto_18
 
-    .line 81
+    .line 86
     :cond_17
     :goto_17
     nop
 
-    .line 83
+    .line 88
     :goto_18
     :try_start_18
     invoke-static {p0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->ensureFirstRunSkipped(Landroid/content/Context;)V
     :try_end_1b
     .catchall {:try_start_18 .. :try_end_1b} :catchall_1c
 
-    .line 85
+    .line 90
     goto :goto_1d
 
-    .line 84
+    .line 89
     :catchall_1c
     move-exception v0
 
-    .line 87
+    .line 92
     :goto_1d
     :try_start_1d
     invoke-static {p0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->getMode(Landroid/content/Context;)I
 
     move-result v0
 
-    .line 88
+    .line 93
     if-nez v0, :cond_24
 
     return-object p0
 
-    .line 89
+    .line 94
     :cond_24
     new-instance v1, Landroid/content/res/Configuration;
 
@@ -2398,7 +2530,7 @@
 
     invoke-direct {v1, v2}, Landroid/content/res/Configuration;-><init>(Landroid/content/res/Configuration;)V
 
-    .line 90
+    .line 95
     const/4 v2, 0x2
 
     if-ne v0, v2, :cond_37
@@ -2410,7 +2542,7 @@
     :cond_37
     const/16 v0, 0x10
 
-    .line 91
+    .line 96
     :goto_39
     iget v2, v1, Landroid/content/res/Configuration;->uiMode:I
 
@@ -2420,7 +2552,7 @@
 
     iput v0, v1, Landroid/content/res/Configuration;->uiMode:I
 
-    .line 92
+    .line 97
     invoke-virtual {p0, v1}, Landroid/content/Context;->createConfigurationContext(Landroid/content/res/Configuration;)Landroid/content/Context;
 
     move-result-object p0
@@ -2429,10 +2561,10 @@
 
     return-object p0
 
-    .line 93
+    .line 98
     :catchall_45
     move-exception v0
 
-    .line 94
+    .line 99
     return-object p0
 .end method

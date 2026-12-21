@@ -263,11 +263,7 @@
     const/4 v4, 0x2
 
     :goto_2
-    invoke-virtual {v2}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    invoke-static {v1, v0}, Lcom/topstack/kilonotes/darkmode/DarkMode;->styleWindow(Landroid/view/Window;Landroid/content/Context;)V
+    invoke-static {v1}, Lcom/topstack/kilonotes/darkmode/DarkMode;->styleWindow(Landroid/view/Window;)V
 
     return-void
 .end method

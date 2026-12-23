@@ -37,7 +37,8 @@
     <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
     <permission android:name="com.topstack.kilonotes.pad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
     <uses-permission android:name="com.topstack.kilonotes.pad.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
-    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.topstack.kilonotes.KiloApp" android:networkSecurityConfig="@xml/network_security_conf" android:requestLegacyExternalStorage="true" android:supportsRtl="true" android:theme="@style/Theme.Kilonotes" android:usesCleartextTraffic="true">
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round" android:label="@string/app_name" android:largeHeap="true" android:name="com.topstack.kilonotes.KiloApp" android:networkSecurityConfig="@xml/network_security_conf" android:requestLegacyExternalStorage="true" android:supportsRtl="true" android:theme="@style/Theme.Kilonotes" android:usesCleartextTraffic="true">
         <activity android:exported="false" android:name="com.topstack.kilonotes.MainActivity"/>
         <service android:enabled="true" android:exported="false" android:foregroundServiceType="microphone" android:name="com.topstack.kilonotes.base.audio.AudioRecordService"/>
         <profileable android:shell="true"/>

@@ -71,7 +71,7 @@
     <string name="ai_to_upgrade_tip">アップグレード</string>
     <string name="ai_vip_quota_out_tip">会員様、今月は限度額の上限に達してしまいました。続きは本日の無料限度額をご利用いただけます</string>
     <string name="album">アルバム</string>
-    <string name="app_name">笔记本</string>
+    <string name="app_name">Rosenote</string>
     <string name="ask_later">後で</string>
     <string name="backup_dialog_failure_title">バックアップに失敗しました。しばらくしてからもう一度お試しください</string>
     <string name="backup_dialog_process_title">データをバックアップ中、しばらくお待ちください</string>

@@ -71,7 +71,7 @@
     <string name="ai_to_upgrade_tip">Обновить</string>
     <string name="ai_vip_quota_out_tip">Уважаемый участник, квота на этот месяц была израсходована, и теперь вы можете использовать дневную бесплатную квоту</string>
     <string name="album">Альбом</string>
-    <string name="app_name">笔记本</string>
+    <string name="app_name">Rosenote</string>
     <string name="ask_later">Не сейчас</string>
     <string name="backup_dialog_failure_title">Ошибка резервного копирования, повторите попытку позже</string>
     <string name="backup_dialog_process_title">Резервное копирование данных, пожалуйста, подождите</string>

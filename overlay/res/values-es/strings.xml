@@ -71,7 +71,7 @@ Contenido del correo electrónico:
     <string name="ai_to_upgrade_tip">Ir a actualizar</string>
     <string name="ai_vip_quota_out_tip">Estimado miembro, la cuota de este mes se ha agotado y luego puede usar la cuota gratuita diaria</string>
     <string name="album">Álbum</string>
-    <string name="app_name">笔记本</string>
+    <string name="app_name">Rosenote</string>
     <string name="ask_later">Más tarde</string>
     <string name="backup_dialog_failure_title">La copia de seguridad falló, inténtelo de nuevo más tarde</string>
     <string name="backup_dialog_process_title">Realizando copia de seguridad de los datos, por favor espere</string>

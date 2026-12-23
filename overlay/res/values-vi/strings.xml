@@ -71,7 +71,7 @@
     <string name="ai_to_upgrade_tip">Đi nâng cấp</string>
     <string name="ai_vip_quota_out_tip">Kính thưa thành viên, hạn ngạch tháng này đã sử dùng hết, ngày tiếp theo có thể sử dùng hạn ngạch miễn phí</string>
     <string name="album">Thư viện ảnh</string>
-    <string name="app_name">Rosenote</string>
+    <string name="app_name">RoseNote</string>
     <string name="ask_later">Sau này nói sau</string>
     <string name="backup_dialog_failure_title">Không thể sao lưu, vui lòng thử lại sau</string>
     <string name="backup_dialog_process_title">Đang sao lưu dữ liệu, vui lòng chờ trong giây lát</string>

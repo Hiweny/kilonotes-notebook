@@ -71,7 +71,7 @@
     <string name="ai_to_upgrade_tip">去升级</string>
     <string name="ai_vip_quota_out_tip">尊敬的会员，本月的额度已经用完，接下来可以使用每日的免费额度</string>
     <string name="album">相簿</string>
-    <string name="app_name">Rosenote</string>
+    <string name="app_name">RoseNote</string>
     <string name="ask_later">以后再说</string>
     <string name="backup_dialog_failure_title">备份失败，请稍后重试</string>
     <string name="backup_dialog_process_title">正在备份数据，请稍后</string>

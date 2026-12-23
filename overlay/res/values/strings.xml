@@ -72,7 +72,7 @@ Email content:
     <string name="ai_vip_quota_out_tip">Dear member, your monthly allowance for free AI questions has been used up. You can now use the daily free allowance</string>
     <string name="album">Album</string>
     <string name="androidx_startup">androidx.startup</string>
-    <string name="app_name">Rosenote</string>
+    <string name="app_name">RoseNote</string>
     <string name="app_version_text">%1$s ( %2$s )</string>
     <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
     <string name="ask_later">Later</string>
